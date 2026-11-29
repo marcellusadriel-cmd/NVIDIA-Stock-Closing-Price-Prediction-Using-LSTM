@@ -24,6 +24,7 @@ This project applies the **Long Short-Term Memory (LSTM)** architecture—an adv
 
 ## 3. Data Description
 * **Data Source:** Yahoo Finance (NVIDIA Corporation), accessed directly via the yfinance library.
+* **Data Link:** https://finance.yahoo.com/quote/NVDA/history/
 * **Time Range:** January 1, 2020 to January 1, 2026 (daily data across active trading days).
 * **Dataset Attributes:**
   * Date: Trading transaction date (time-series index).
