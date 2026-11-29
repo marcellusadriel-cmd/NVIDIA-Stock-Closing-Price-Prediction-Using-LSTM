@@ -12,7 +12,7 @@ This project applies the **Long Short-Term Memory (LSTM)** architecture—an adv
 ---
 
 ## 2. Case Description
-* **Problem Statement:** Predicting the closing price of NVIDIA stock on the next trading day based on historical price movements over the previous **30 trading days** (sliding window with `look_back = 30`).
+* **Problem Statement:** Predicting the closing price of NVIDIA stock on the next trading day based on historical price movements over the previous **30 trading days** (sliding window with look_back = 30).
 * **Objective:** Building a sequential LSTM-based model capable of recognizing historical price trend patterns of NVDIA stock and evaluating its prediction accuracy on unseen test data.
 * **Workflow:**
   1. Automated retrieval of historical stock data via the Yahoo Finance API.
