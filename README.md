@@ -49,5 +49,5 @@ This project applies the **Long Short-Term Memory (LSTM)** architecture—an adv
 ---
 
 ## 5. Coding
-The complete implementation can be executed directly in Google Colab:
+The complete implementation can be downloaded from Code.ipynb or executed directly in Google Colab:
 * **Google Colab Link:** https://colab.research.google.com/drive/1A3x_tPRrvR1Px8vl2vKQSvwKm6GJtODD?usp=sharing
